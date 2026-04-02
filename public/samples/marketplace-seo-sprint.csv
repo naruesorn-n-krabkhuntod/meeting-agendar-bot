@@ -1,0 +1,6 @@
+name,today,planning,blockers
+Naruesorn,Add AEO Schema markup and optimize Insights page (commit fa6485c3) — also fixed Sitemap and RSS Feed (commit 29fb4bf3),Add LLMs.txt and update Review Schema for AEO optimization tomorrow,None
+Wauradi,Develop Buyer page initial structure (commit 4b2dbc91) and prepare Business Detail File upload feature,Continue Buyer page UI refinement and submit PR for review,None
+Ploy,Write test plan for Buyer page flows — registration, listing view, and inquiry submission,Run smoke tests on Sitemap and RSS fix pushed by Naruesorn,None
+Aom,Finalize Buyer page wireframes and hand off to Wauradi — all screens complete,Archive design files and start on Business Detail File upload UX,None
+Tarn,Weekly check-in with stakeholders — positive feedback on SEO improvements visible in Search Console,Update sprint board and confirm Buyer page goes to QA by Friday,None
